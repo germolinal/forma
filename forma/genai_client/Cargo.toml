@@ -16,7 +16,7 @@ tokio-util = { workspace = true }
 tokio = { workspace = true }
 tokio-stream = { workspace = true }
 derive = { workspace = true }
-google-cloud-aiplatform-v1 = { version = "1.17", default-features = false, features = [
+google-cloud-aiplatform-v1 = { version = "1.19", default-features = false, features = [
     "prediction-service",
 ] }
 google-cloud-gax = "1"

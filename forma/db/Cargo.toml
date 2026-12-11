@@ -13,7 +13,7 @@ integration_test = []
 [dependencies]
 chrono = { workspace = true }
 protocols = { path = "../protocols" }
-mongodb = { version = "3.9" , features = [] }
+mongodb = { version = "3.11" , features = [] }
 serde = { workspace = true }
 serde_json = { workspace = true }
 async-trait = { workspace = true }
